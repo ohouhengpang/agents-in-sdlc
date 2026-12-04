@@ -1,67 +1,67 @@
 ---
-title: "Lección 10 - Repaso y pasos siguientes"
-description: "Repasa el flujo de la aplicación, los dos hitos de PR, los ejercicios de lienzo y las prácticas de calidad reutilizables; después, explora otros recursos."
+title: "Lección 10 - Repaso y próximos pasos"
+description: "Repasa el flujo de trabajo de la aplicación Copilot, los dos hitos de PR, los ejercicios con lienzos y las prácticas de calidad reutilizables; después, explora otros recursos."
 authors:
   - geektrainer
 lastUpdated: 2026-09-29
 ---
 
-Has utilizado la aplicación GitHub Copilot durante un flujo continuo de Tailspin Toys. Has aprendido a:
+Has usado la aplicación GitHub Copilot en un flujo de trabajo continuo con Tailspin Toys. En concreto:
 
-- conectar un repositorio, explorar el espacio de trabajo y la lista de trabajo pendiente inicial de la aplicación y probar un chat rápido.
-- iniciar una sesión específica de valoraciones por estrellas, revisar el resultado en un lienzo de navegador y combinar manualmente tu primera solicitud de incorporación de cambios (PR).
-- partir de la incidencia de filtrado, definir el enfoque en modo **Plan**, desarrollarlo en modo **Autopilot** y revisarlo en modo **Interactive**.
-- orientar al agente con instrucciones personalizadas y después personalizar la habilidad `quality-checks` existente y utilizarla para ejecutar pruebas unitarias, lint y comprobaciones de tipos.
-- probar el trabajo con el servidor MCP de Playwright en un navegador real.
-- crear y seleccionar un agente personalizado QA para evaluar requisitos, cobertura, resultados de scripts de la habilidad y pruebas de observación del navegador.
-- revisar el cambio completo de filtrado y autorizar **Agent Merge** para la segunda PR.
-- utilizar el lienzo Database Explorer existente y, después, crear y probar un lienzo de clasificación respaldado por el repositorio.
+- conectaste un repositorio, exploraste el espacio de trabajo de la aplicación y la lista de tareas pendientes inicial, y probaste un chat rápido;
+- iniciaste una sesión centrada en las valoraciones con estrellas, revisaste el resultado en el lienzo del navegador y fusionaste manualmente tu primera solicitud de incorporación de cambios (PR);
+- partiste de la incidencia de filtrado, definiste el enfoque en el modo **Plan**, lo implementaste en el modo **Autopilot** y lo revisaste en el modo **Interactive**;
+- orientaste al agente con instrucciones personalizadas, personalizaste la habilidad existente `quality-checks` y la usaste para ejecutar pruebas unitarias, lint y comprobaciones de tipos;
+- añadiste el servidor Playwright Model Context Protocol (MCP) y lo usaste para explorar el filtrado en un navegador real;
+- creaste y seleccionaste un agente personalizado de control de calidad (QA) para evaluar los requisitos, la cobertura, los resultados de la habilidad y las pruebas del navegador;
+- revisaste todos los cambios de filtrado y autorizaste **Agent Merge** para la segunda PR;
+- usaste el lienzo existente **Database Explorer** y, después, creaste y probaste un lienzo de triaje respaldado por el repositorio.
 
-## Qué has entregado
+## Lo que has publicado
 
-El taller tiene dos hitos de PR, cada uno en su propia rama a partir de `main` actualizado:
+El taller tiene dos hitos de PR, cada uno en su propia rama basada en la versión actualizada de `main`:
 
-1. **Valoraciones por estrellas:** mostrar el `starRating` existente y un estado explícito sin valoración en las tarjetas de juegos.
-2. **Filtrado y flujo de calidad:** implementar el filtrado, actualizar las instrucciones y aplicarlas a la funcionalidad, personalizar el informe de `quality-checks`, crear un perfil QA e incluir las pruebas asociadas.
+1. **Valoraciones con estrellas:** mostrar el valor existente de `starRating` y un estado explícito para los juegos sin valorar en las tarjetas.
+2. **Filtrado y flujo de trabajo de calidad:** implementar el filtrado, actualizar las instrucciones y aplicarlas a la funcionalidad, personalizar el informe de `quality-checks`, crear un perfil de QA e incluir las pruebas asociadas.
 
-Desde la planificación del filtrado hasta la apertura de su PR, utilizaste la misma sesión, worktree y rama. Reunimos ese trabajo en una sola PR para agilizar el taller. Después, utilizaste Database Explorer y creaste un lienzo de clasificación respaldado por el repositorio sin repetir el flujo de PR.
+Desde la planificación del filtrado hasta la apertura de su PR, usaste la misma sesión, el mismo árbol de trabajo y la misma rama. Agrupamos ese trabajo en una PR para simplificar el taller. Después usaste **Database Explorer** y creaste un lienzo de triaje respaldado por el repositorio sin repetir el flujo de trabajo de la PR.
 
 ## Distintos tipos de verificación
 
-Comprobaste el código de varias formas: pruebas automatizadas, tu propia inspección en el navegador y la exploración de Copilot en el navegador mediante MCP. La habilidad `quality-checks` ejecutó pruebas unitarias, lint y comprobaciones de tipos y presentó los resultados con el nuevo formato. QA reunió esos resultados junto con una revisión de los requisitos y la cobertura de pruebas antes de la PR.
+Comprobaste el código de varias formas: con pruebas automatizadas, mediante tu propia inspección en el navegador y con la exploración del navegador que realizó Copilot a través de MCP. La habilidad `quality-checks` ejecutó pruebas unitarias, lint y comprobaciones de tipos, y presentó los resultados en el formato nuevo. QA reunió esos resultados con una revisión de los requisitos y de la cobertura de las pruebas antes de la PR.
 
-Las pruebas añadidas deben cubrir carencias reales; una ejecución QA que no necesita pruebas nuevas puede ser correcta. Las herramientas ausentes, las comprobaciones omitidas y los fallos son bloqueos visibles, no resultados satisfactorios. Revisa el código y las pruebas de verificación antes de autorizar la combinación y actualiza las afectadas después de los cambios.
+Las pruebas nuevas deben cubrir carencias reales; una ejecución de QA que no necesite pruebas nuevas también puede ser correcta. Las herramientas que faltan, las comprobaciones omitidas y los fallos son bloqueos visibles, no resultados satisfactorios. Revisa el código y las pruebas antes de autorizar la fusión, y actualiza las pruebas afectadas después de hacer cambios.
 
-## Procedimientos recomendados
+## Prácticas recomendadas
 
-El contexto y las herramientas que proporcionas a Copilot influyen en su trabajo. En este taller has actualizado instrucciones, personalizado una habilidad, creado un perfil QA, configurado un servidor MCP y creado un lienzo. Reutiliza estas personalizaciones entre sesiones y ajústalas a medida que cambien las necesidades del equipo. Las instrucciones establecen estándares, las habilidades describen tareas repetibles, los agentes personalizados definen roles especializados, los servidores MCP conectan herramientas externas y los lienzos proporcionan superficies interactivas compartidas. Revisa los cambios reales y los resultados de las herramientas, no solo el resumen del agente.
+El contexto y las herramientas que proporcionas influyen en el trabajo de Copilot. En este taller actualizaste instrucciones, personalizaste una habilidad, creaste un perfil de QA, configuraste un servidor MCP y creaste un lienzo. Reutiliza estas personalizaciones en distintas sesiones y ajústalas a medida que cambien las necesidades del equipo. Las instrucciones establecen estándares, las habilidades describen tareas repetibles, los agentes personalizados definen roles especializados, los servidores MCP conectan herramientas externas y los lienzos proporcionan espacios interactivos compartidos. Revisa los cambios reales y los resultados de las herramientas, no solo el resumen del agente.
 
-Adapta el **modo y el modelo** a la tarea. Utiliza **Plan** para razonar sobre un enfoque antes de desarrollar, **Interactive** para mantener el control durante cambios concretos y **Autopilot** solo para tareas aisladas y bien delimitadas. Elige un modelo más rápido para las modificaciones rutinarias y otro más capaz, con mayor esfuerzo de razonamiento, para el trabajo complejo.
+Adapta el **modo y el modelo** a la tarea. Usa **Plan** para pensar un enfoque antes de empezar a implementarlo, **Interactive** para colaborar en cambios concretos y **Autopilot** solo para tareas bien delimitadas y aisladas. Elige un modelo más rápido para ediciones rutinarias y otro más capaz, con mayor capacidad de razonamiento, para trabajos complejos.
 
-El contexto sigue siendo tan importante como la infraestructura. Describir con claridad *qué* quieres crear, *por qué* y *cómo* cambia sustancialmente el resultado. Los chats rápidos son un buen lugar para delimitar una idea antes de dedicarle una sesión completa.
+El contexto sigue siendo tan importante como la infraestructura. Describir con claridad *qué* quieres crear, *por qué* y *cómo* influye de forma significativa en el resultado. Los chats rápidos son útiles para delimitar una idea antes de convertirla en una sesión completa.
 
-## Más opciones para explorar
+## Más cosas que puedes explorar
 
-Ya conoces el flujo de trabajo principal. Estas son algunas funcionalidades adicionales que merece la pena explorar:
+Ya has completado el flujo de trabajo principal. Aquí tienes otras funciones que puedes probar:
 
-- [**Automatizaciones**][using-automations] para tareas recurrentes o bajo demanda, como resumir el trabajo reciente. Revisa la programación, los permisos y el alcance antes de adoptar una; crear una automatización es un siguiente paso, no parte de este taller.
-- **Rubber duck** para razonar sobre un problema y obtener comentarios pertinentes antes de desarrollar.
-- [`/chronicle`][chronicle] para generar una narración de lo sucedido en una sesión.
-- [Usar tu propia clave (BYOK)][byok] para utilizar modelos de tu propio proveedor, incluidos modelos locales mediante Ollama, Foundry Local o LM Studio.
-- [Vínculos profundos][deep-links] para abrir la aplicación directamente en un repositorio, una sesión o una indicación.
+- [**Automatizaciones**][using-automations] para tareas periódicas o puntuales, como resumir el trabajo reciente. Revisa la programación, los permisos y el alcance antes de adoptar una; crear una automatización es un paso posterior, no forma parte de este taller.
+- El **patito de goma** para explicar un problema y obtener comentarios útiles antes de empezar.
+- [`/chronicle`][chronicle] para generar una narración de lo ocurrido en una sesión.
+- [Usar tu propia clave (BYOK)][byok] para utilizar modelos de tu proveedor, incluidos modelos locales mediante Ollama, Foundry Local o LM Studio.
+- [Enlaces profundos][deep-links] para abrir la aplicación directamente en un repositorio, una sesión o un prompt.
 
-## Pasos siguientes
+## Próximos pasos
 
-La mejor forma de mejorar con cualquier herramienta es seguir utilizándola. Úsala para código de producción, proyectos personales o esa pequeña aplicación que llevas años pensando en crear. Comparte lo que aprendas con el equipo y aprende de sus experiencias. Y, como siempre, consulta la documentación.
+La mejor forma de mejorar con cualquier herramienta es seguir usándola. Úsala para código de producción, proyectos personales o esa pequeña aplicación que tienes en mente desde hace años y aún no has creado. Comparte lo que aprendas con el equipo y aprende de sus experiencias. Y, como siempre, explora la documentación.
 
-Para explorar más elementos del ecosistema de GitHub Copilot, consulta el [recorrido de VS Code][vscode-harness], el [recorrido de Copilot CLI][cli-harness] o el [recorrido del agente en la nube][cloud-harness].
+Si quieres explorar más el ecosistema de GitHub Copilot, consulta el [recorrido de VS Code][vscode-harness], el [recorrido de Copilot CLI][cli-harness] o el [recorrido del agente en la nube][cloud-harness].
 
 ## Recursos
 
 - [Acerca de la aplicación GitHub Copilot][about-copilot-app]
-- [Introducción a la aplicación GitHub Copilot][getting-started]
+- [Primeros pasos con la aplicación GitHub Copilot][getting-started]
 - [Personalizar la aplicación GitHub Copilot][customize]
-- [Utilizar automatizaciones][using-automations]
+- [Usar automatizaciones][using-automations]
 - [Trabajar con extensiones de lienzo][canvas-docs]
 
 [vscode-harness]: ../../vscode/
